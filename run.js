@@ -1116,12 +1116,12 @@ ${section('在线客服 Live Chat', `
   </div>
 `)}
 
-${section('电话 Phone', `
+${phInbound > 0 ? section('电话 Phone', `
   <div class="cols">
     <div class="team-panel"><h3>Team Summary</h3>${phTeamTable}</div>
     <div><h3>Individual Breakdown</h3>${phAgentTable}</div>
   </div>
-`)}
+`) : ''}
 
 ${section('邮件 Email', `
   <div class="cols">

@@ -893,7 +893,7 @@ function generateAlerts(data, prevData, totalT, prevStats) {
     if (prevData) {
       mkChange('在线客服 CSAT',  util.team.satisfaction ?? liveChat.team.satisfaction, prevData.lc?.csat);
       mkChange('在线客服 FCR',   util.team.fcr ?? liveChat.team.fcr,                  prevData.lc?.fcr);
-      mkChange('电话 CSAT',      phone.team.satisfaction,                              prevData.ph?.csat);
+      if (toInt(phone.team.inbound) > 0) mkChange('电话 CSAT', phone.team.satisfaction, prevData.ph?.csat);
       mkChange('邮件 SLA',       sla.overallSLA,                                       prevData.em?.sla);
       mkChange('日PC',           outbound.team.totalPC,                                prevData.ob?.dailyPC);
     }

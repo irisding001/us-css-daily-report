@@ -857,8 +857,10 @@ function generateAlerts(data, prevData, totalT, prevStats) {
   checkT('在线客服', 'CSAT', util.team.satisfaction ?? liveChat.team.satisfaction, 84);
   checkT('在线客服', 'FCR', util.team.fcr ?? liveChat.team.fcr, 95);
   checkT('在线客服', '30s接通率', liveChat.team.thirtySecRate, 90);
-  checkT('电话', '20s接通率', phone.team.ans20s, 95);
-  checkT('电话', 'CSAT', phone.team.satisfaction, 84);
+  if (toInt(phone.team.inbound) > 0) {
+    checkT('电话', '20s接通率', phone.team.ans20s, 95);
+    checkT('电话', 'CSAT', phone.team.satisfaction, 84);
+  }
   checkT('邮件', 'Overall SLA', sla.overallSLA, 90);
 
   const agentIssues = [];
@@ -1010,13 +1012,14 @@ function generateHTML(data, dateStr, prevStats = null, prevData = null) {
   );
 
   // ── Phone ──────────────────────────────────────────────────
+  const phInbound = toInt(phone.team.inbound);
   const phTeamTable = table(
     th(b('指标','Metric'), b('数值','Value')),
     [
       trTeam(b('呼入量','Inbound Calls'),         phone.team.inbound,                              smallDelta(phone.team.inbound, prevData?.ph?.inbound)),
       trTeam(b('接通率','Answer Rate'),           phone.team.ansRate),
-      trTeam(b('20s接通率','20s Answer Rate'),    withTarget(phone.team.ans20s, 95),               smallDelta(phone.team.ans20s, prevData?.ph?.ans20s)),
-      trTeam(b('满意度','CSAT'),                  withTarget(phone.team.satisfaction, 84),         smallDelta(phone.team.satisfaction, prevData?.ph?.csat)),
+      trTeam(b('20s接通率','20s Answer Rate'),    phInbound > 0 ? withTarget(phone.team.ans20s, 95) : '-',         phInbound > 0 ? smallDelta(phone.team.ans20s, prevData?.ph?.ans20s) : ''),
+      trTeam(b('满意度','CSAT'),                  phInbound > 0 ? withTarget(phone.team.satisfaction, 84) : '-',   phInbound > 0 ? smallDelta(phone.team.satisfaction, prevData?.ph?.csat) : ''),
       trTeam(b('一次性解决率','FCR'),              withTarget(phone.team.fcr, 95)),
       trTeam(b('平均通话时长','Avg Call Duration'), phone.team.avgDuration),
     ]

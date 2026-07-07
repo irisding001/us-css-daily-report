@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>US CSS Daily Report — 2026-07-06</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "Segoe UI", Arial, sans-serif; background: #f5f7fa; color: #1a1a2e; padding: 24px; }
+  h1 { font-size: 22px; font-weight: 700; color: #0a3d62; margin-bottom: 24px; border-bottom: 3px solid #0a3d62; padding-bottom: 10px; }
+  h2 { font-size: 16px; font-weight: 700; color: #fff; margin-bottom: 14px; padding: 10px 16px; background: linear-gradient(135deg, #1565c0, #1e88e5); border-radius: 8px; letter-spacing: 0.3px; }
+  h3 { font-size: 13px; font-weight: 600; color: #555; margin: 12px 0 6px; text-transform: uppercase; letter-spacing: 0.5px; }
+  .section { background: white; border-radius: 10px; padding: 20px; margin-bottom: 20px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+  .cols { display: grid; grid-template-columns: 260px 1fr; gap: 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { background: #f0f4ff; color: #0a3d62; text-align: left; padding: 8px 12px; border-bottom: 2px solid #c0d0f0; white-space: nowrap; }
+  td { padding: 7px 12px; border-bottom: 1px solid #eef0f5; }
+  tr:hover td { background: #f8f9ff; }
+  .team-row td { font-weight: 600; background: #f0f4ff; }
+  .meta { font-size: 11px; color: #888; margin-top: 4px; }
+  .en { font-size: 11px; color: #888; font-weight: 400; }
+  .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+  .stat-card { background: #fff; border: 1px solid #e0e8f5; border-radius: 10px; padding: 20px 22px 16px; display: flex; flex-direction: column; gap: 6px; box-shadow: 0 2px 8px rgba(21,101,192,.08); position: relative; overflow: hidden; }
+  .stat-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #1565c0, #42a5f5); }
+  .stat-label { font-size: 13px; font-weight: 600; color: #0a3d62; line-height: 1.3; }
+  .stat-label .en { display: block; font-size: 11px; font-weight: 400; color: #7a90b0; margin-top: 1px; }
+  .stat-value { font-size: 38px; font-weight: 700; color: #1565c0; line-height: 1.1; margin-top: 2px; }
+  .stat-detail { font-size: 11.5px; color: #6a80a0; margin-top: 4px; padding-top: 8px; border-top: 1px solid #eef2f8; }
+  .team-panel { background: #f0f4ff; border-radius: 10px; padding: 14px 16px; }
+  .team-panel h3 { color: #0a3d62; }
+  .alert-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .alert-block { background: #f8f9ff; border-radius: 8px; padding: 14px 16px; border: 1px solid #e0e8f5; }
+  .alert-block h3 { font-size: 13px; font-weight: 600; color: #0a3d62; margin-bottom: 10px; text-transform: none; letter-spacing: 0; }
+  .alert-block ul { list-style: none; margin: 0; padding: 0; }
+  .alert-block li { font-size: 13px; padding: 5px 0; border-bottom: 1px solid #eef0f5; line-height: 1.4; }
+  .alert-block li:last-child { border-bottom: none; }
+  .alert-ch { display: inline-block; font-size: 10px; color: #fff; background: #1565c0; border-radius: 3px; padding: 1px 5px; margin-right: 4px; vertical-align: middle; }
+  @media (max-width: 700px) { .cols { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<h1>US CSS Daily Report &nbsp;—&nbsp; 2026-07-06</h1>
+
+<div class="section"><h2>总览 Overview</h2>
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div class="stat-label">总工单合计<span class="en">Total Tickets</span></div>
+      <div class="stat-value">98</div>
+      <div style="font-size:11px;color:#4caf50;margin-top:3px">▲ 96 vs T-1</div>
+      <div class="stat-detail">在线客服 34 &nbsp;·&nbsp; 邮件 30 &nbsp;·&nbsp; 电话 34</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">人均工单<span class="en">Tickets per Agent</span></div>
+      <div class="stat-value">8</div>
+      <div style="font-size:11px;color:#4caf50;margin-top:3px">▲ 7 vs T-1</div>
+      <div class="stat-detail">在岗 12 人 <span style="font-size:11px;color:#4caf50">(+8)</span></div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">日PC<span class="en">Daily PC</span></div>
+      <div class="stat-value">6</div>
+      <div style="font-size:11px;color:#4caf50;margin-top:3px">▲ 5 vs T-1</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">月PC合计<span class="en">Month-to-Date PC</span></div>
+      <div class="stat-value">22</div>
+    </div>
+  </div></div>
+
+<div class="section"><h2>分析与提醒 Analysis & Alerts</h2><div class="alert-grid">
+  <div class="alert-block">
+    <h3>⚠️ 低于目标指标</h3>
+    <ul><li><span class="alert-ch">在线客服</span> FCR <strong>94.1%</strong> <span style="color:#f44336">目标 ≥95%</span></li></ul>
+  </div>
+  <div class="alert-block">
+    <h3>📊 环比变化 (vs T-1)</h3>
+    <ul><li>总工单: 2 → 98 <span style="color:#4caf50">▲96 (4800%)</span></li><li>在线客服 CSAT: 50 → 100 <span style="color:#4caf50">▲50 (100%)</span></li><li>日PC: 1 → 6 <span style="color:#4caf50">▲5 (500%)</span></li></ul>
+  </div>
+  <div class="alert-block">
+    <h3>👥 个人关注</h3>
+    <ul><li><span class="alert-ch">LC</span> alvinsim FCR <strong>0.0%</strong></li><li><span class="alert-ch">Email</span> calventan SLA <strong>50.0%</strong></li><li><span class="alert-ch">Email</span> terrychen SLA <strong>67.0%</strong></li></ul>
+  </div>
+</div></div>
+
+<div class="section"><h2>在线客服 Live Chat</h2>
+  <div class="cols">
+    <div class="team-panel"><h3>Team Summary</h3><table><thead><tr><th>指标<br><span class="en">Metric</span></th><th>数值<br><span class="en">Value</span></th></tr></thead><tbody><tr><td>总工单<br><span class="en">Total Tickets</span></td><td><strong style="color:#0a3d62">34</strong> <span style="font-size:11px;color:#4caf50;font-weight:400">▲32</span></td></tr><tr><td>工时利用率<br><span class="en">Utilization Rate</span></td><td><strong style="color:#0a3d62">66.8%</strong></td></tr><tr><td>满意度<br><span class="en">CSAT</span></td><td><strong style="color:#0a3d62">100.0%<span style="color:#4caf50;font-size:15px;margin-left:4px;vertical-align:middle">●</span><span style="font-size:11px;color:#888;display:block;margin-top:2px">目标 ≥84%</span></strong> <span style="font-size:11px;color:#4caf50;font-weight:400">▲50</span></td></tr><tr><td>一次性解决率<br><span class="en">FCR</span></td><td><strong style="color:#0a3d62">94.1%<span style="color:#f44336;font-size:15px;margin-left:4px;vertical-align:middle">●</span><span style="font-size:11px;color:#888;display:block;margin-top:2px">目标 ≥95%</span></strong> <span style="font-size:11px;color:#f44336;font-weight:400">▼6</span></td></tr><tr><td>30s接通率<br><span class="en">30s Answer Rate</span></td><td><strong style="color:#0a3d62">100.0%<span style="color:#4caf50;font-size:15px;margin-left:4px;vertical-align:middle">●</span><span style="font-size:11px;color:#888;display:block;margin-top:2px">目标 ≥90%</span></strong></td></tr></tbody></table></div>
+    <div><h3>Individual Breakdown</h3><table><thead><tr><th>客服<br><span class="en">Agent</span></th><th>工单量<br><span class="en">Tickets</span></th><th>工时利用率<br><span class="en">Utilization</span></th><th>平均处理时长<br><span class="en">Avg Handle Time</span></th><th>满意度<br><span class="en">CSAT</span></th><th>一次性解决率<br><span class="en">FCR</span></th></tr></thead><tbody><tr><td>alvinsim</td><td>2</td><td>99.8%</td><td>29.9m</td><td>100.0%<span style="color:#4caf50;font-size:15px;margin-left:4px;vertical-align:middle">●</span><span style="font-size:11px;color:#888;display:block;margin-top:2px">目标 ≥84%</span></td><td>0.0%<span style="color:#f44336;font-size:15px;margin-left:4px;vertical-align:middle">●</span><span style="font-size:11px;color:#888;display:block;margin-top:2px">目标 ≥95%</span></td></tr><tr><td>jeanliew</td><td>7</td><td>91.1%</td><td>17.9m</td><td>100.0%<span style="color:#4caf50;font-size:15px;margin-left:4px;vertical-align:middle">●</span><span style="font-size:11px;color:#888;display:block;margin-top:2px">目标 ≥84%</span></td><td>100.0%<span style="color:#4caf50;font-size:15px;margin-left:4px;vertical-align:middle">●</span><span style="font-size:11px;color:#888;display:block;margin-top:2px">目标 ≥95%</span></td></tr><tr><td>muhamadfaisal</td><td>14</td><td>85.7%</td><td>7.8m</td><td>100.0%<span style="color:#4caf50;font-size:15px;margin-left:4px;vertical-align:middle">●</span><span style="font-size:11px;color:#888;display:block;margin-top:2px">目标 ≥84%</span></td><td>100.0%<span style="color:#4caf50;font-size:15px;margin-left:4px;vertical-align:middle">●</span><span style="font-size:11px;color:#888;display:block;margin-top:2px">目标 ≥95%</span></td></tr><tr><td>whitneylee</td><td>2</td><td>17.3%</td><td>10.3m</td><td>-</td><td>100.0%<span style="color:#4caf50;font-size:15px;margin-left:4px;vertical-align:middle">●</span><span style="font-size:11px;color:#888;display:block;margin-top:2px">目标 ≥95%</span></td></tr><tr><td>zaydentan</td><td>9</td><td>99.6%</td><td>8.8m</td><td>-</td><td>100.0%<span style="color:#4caf50;font-size:15px;margin-left:4px;vertical-align:middle">●</span><span style="font-size:11px;color:#888;display:block;margin-top:2px">目标 ≥95%</span></td></tr></tbody></table></div>
+  </div>
+</div>
+
+<div class="section"><h2>电话 Phone</h2>
+  <div class="cols">
+    <div class="team-panel"><h3>Team Summary</h3><table><thead><tr><th>指标<br><span class="en">Metric</span></th><th>数值<br><span class="en">Value</span></th></tr></thead><tbody><tr><td>呼入量<br><span class="en">Inbound Calls</span></td><td><strong style="color:#0a3d62">34</strong> <span style="font-size:11px;color:#4caf50;font-weight:400">▲34</span></td></tr><tr><td>接通率<br><span class="en">Answer Rate</span></td><td><strong style="color:#0a3d62">100.0%</strong></td></tr><tr><td>20s接通率<br><span class="en">20s Answer Rate</span></td><td><strong style="color:#0a3d62">100.0%<span style="color:#4caf50;font-size:15px;margin-left:4px;vertical-align:middle">●</span><span style="font-size:11px;color:#888;display:block;margin-top:2px">目标 ≥95%</span></strong> <span style="font-size:11px;color:#4caf50;font-weight:400">▲100</span></td></tr><tr><td>满意度<br><span class="en">CSAT</span></td><td><strong style="color:#0a3d62">100.0%<span style="color:#4caf50;font-size:15px;margin-left:4px;vertical-align:middle">●</span><span style="font-size:11px;color:#888;display:block;margin-top:2px">目标 ≥84%</span></strong> <span style="font-size:11px;color:#4caf50;font-weight:400">▲100</span></td></tr><tr><td>一次性解决率<br><span class="en">FCR</span></td><td><strong style="color:#0a3d62">-</strong></td></tr><tr><td>平均通话时长<br><span class="en">Avg Call Duration</span></td><td><strong style="color:#0a3d62">5m 34s</strong></td></tr></tbody></table></div>
+    <div><h3>Individual Breakdown</h3><table><thead><tr><th>客服<br><span class="en">Agent</span></th><th>呼入量<br><span class="en">Inbound</span></th><th>通话时长<br><span class="en">Call Duration</span></th><th>满意度<br><span class="en">CSAT</span></th></tr></thead><tbody><tr><td>azamuddin</td><td>6</td><td>6m 53s</td><td>0.0%<span style="color:#f44336;font-size:15px;margin-left:4px;vertical-align:middle">●</span><span style="font-size:11px;color:#888;display:block;margin-top:2px">目标 ≥84%</span></td></tr><tr><td>calventan</td><td>8</td><td>5m 10s</td><td>0.0%<span style="color:#f44336;font-size:15px;margin-left:4px;vertical-align:middle">●</span><span style="font-size:11px;color:#888;display:block;margin-top:2px">目标 ≥84%</span></td></tr><tr><td>jacelynlim</td><td>3</td><td>12m 31s</td><td>100.0%<span style="color:#4caf50;font-size:15px;margin-left:4px;vertical-align:middle">●</span><span style="font-size:11px;color:#888;display:block;margin-top:2px">目标 ≥84%</span></td></tr><tr><td>jeanliew</td><td>0</td><td>55s</td><td>0.0%<span style="color:#f44336;font-size:15px;margin-left:4px;vertical-align:middle">●</span><span style="font-size:11px;color:#888;display:block;margin-top:2px">目标 ≥84%</span></td></tr><tr><td>muhamadfaisal</td><td>7</td><td>2m 57s</td><td>0.0%<span style="color:#f44336;font-size:15px;margin-left:4px;vertical-align:middle">●</span><span style="font-size:11px;color:#888;display:block;margin-top:2px">目标 ≥84%</span></td></tr><tr><td>terrychen</td><td>4</td><td>3m 38s</td><td>0.0%<span style="color:#f44336;font-size:15px;margin-left:4px;vertical-align:middle">●</span><span style="font-size:11px;color:#888;display:block;margin-top:2px">目标 ≥84%</span></td></tr><tr><td>whitneylee</td><td>6</td><td>6m 3s</td><td>0.0%<span style="color:#f44336;font-size:15px;margin-left:4px;vertical-align:middle">●</span><span style="font-size:11px;color:#888;display:block;margin-top:2px">目标 ≥84%</span></td></tr></tbody></table></div>
+  </div>
+</div>
+
+<div class="section"><h2>邮件 Email</h2>
+  <div class="cols">
+    <div class="team-panel"><h3>Team Summary</h3><table><thead><tr><th>指标<br><span class="en">Metric</span></th><th>数值<br><span class="en">Value</span></th></tr></thead><tbody><tr><td>总工单量<br><span class="en">Total Tickets</span></td><td><strong style="color:#0a3d62">30</strong></td></tr><tr><td>用户邮件量<br><span class="en">User Emails</span></td><td><strong style="color:#0a3d62">30</strong></td></tr><tr><td>已回复量<br><span class="en">Replied</span></td><td><strong style="color:#0a3d62">30</strong></td></tr><tr><td>Overall SLA (conversion CS team)</td><td><strong style="color:#0a3d62">90.8%<span style="color:#4caf50;font-size:15px;margin-left:4px;vertical-align:middle">●</span><span style="font-size:11px;color:#888;display:block;margin-top:2px">目标 ≥90%</span></strong></td></tr></tbody></table></div>
+    <div><h3>Individual Breakdown</h3><table><thead><tr><th>客服<br><span class="en">Agent</span></th><th>工单量<br><span class="en">Tickets</span></th><th>SLA达标率<br><span class="en">SLA Rate</span></th></tr></thead><tbody><tr><td>calventan</td><td>2</td><td>50.0%<span style="color:#f44336;font-size:15px;margin-left:4px;vertical-align:middle">●</span><span style="font-size:11px;color:#888;display:block;margin-top:2px">目标 ≥90%</span></td></tr><tr><td>jacelynlim</td><td>13</td><td>100.0%<span style="color:#4caf50;font-size:15px;margin-left:4px;vertical-align:middle">●</span><span style="font-size:11px;color:#888;display:block;margin-top:2px">目标 ≥90%</span></td></tr><tr><td>terrychen</td><td>15</td><td>67.0%<span style="color:#f44336;font-size:15px;margin-left:4px;vertical-align:middle">●</span><span style="font-size:11px;color:#888;display:block;margin-top:2px">目标 ≥90%</span></td></tr></tbody></table></div>
+  </div>
+</div>
+
+<div class="section"><h2>外呼 Outbound</h2>
+  <div class="cols">
+    <div class="team-panel"><h3>Team Summary</h3><table><thead><tr><th>指标<br><span class="en">Metric</span></th><th>数值<br><span class="en">Value</span></th></tr></thead><tbody><tr><td>Total PC</td><td><strong style="color:#0a3d62">6</strong></td></tr></tbody></table></div>
+    <div><h3>Individual Breakdown</h3><table><thead><tr><th>客服<br><span class="en">Agent</span></th><th>Leads分配量<br><span class="en">Leads Assigned</span></th><th>跟进量<br><span class="en">Follow-ups</span></th><th>有效跟进量<br><span class="en">Eff. Follow-ups</span></th><th>Total PC<br><span class="en">Total PC</span></th></tr></thead><tbody><tr><td>Terry</td><td>28</td><td>22</td><td>3</td><td>0</td></tr><tr><td>Faisal</td><td>32</td><td>34</td><td>9</td><td>0</td></tr><tr><td>Azam</td><td>51</td><td>45</td><td>14</td><td>0</td></tr><tr><td>Alvin</td><td>71</td><td>66</td><td>9</td><td>0</td></tr><tr><td>Jacelyn</td><td>71</td><td>69</td><td>12</td><td>2</td></tr><tr><td>Jean</td><td>84</td><td>81</td><td>12</td><td>1</td></tr><tr><td>Whitney</td><td>89</td><td>86</td><td>24</td><td>2</td></tr><tr><td>Calven</td><td>33</td><td>29</td><td>8</td><td>0</td></tr><tr><td>Vincent</td><td>23</td><td>20</td><td>4</td><td>1</td></tr><tr><td>Zayden</td><td>6</td><td>0</td><td>0</td><td>0</td></tr><tr><td>Wilson</td><td>22</td><td>18</td><td>3</td><td>0</td></tr><tr><td>Zyonn</td><td>21</td><td>15</td><td>1</td><td>0</td></tr></tbody></table></div>
+  </div>
+</div>
+
+<p class="meta">Generated 2026-07-07T18:19:41.578Z &nbsp;|&nbsp; Date: 2026-07-06 (US Eastern)</p>
+</body>
+</html>

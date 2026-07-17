@@ -38,9 +38,10 @@ const DATA_COOKIE = process.env.DATA_COOKIE || '';
 const USCM_COOKIE = process.env.USCM_COOKIE || '';
 const USCM_CSRF   = process.env.USCM_CSRF   || '';
 const portArg = process.argv.find(a => a.startsWith('--port'));
-const PORT = portArg
-  ? parseInt(portArg.includes('=') ? portArg.split('=')[1] : process.argv[process.argv.indexOf(portArg) + 1])
-  : 3001;
+const PORT = process.env.PORT ||
+  (portArg
+    ? parseInt(portArg.includes('=') ? portArg.split('=')[1] : process.argv[process.argv.indexOf(portArg) + 1])
+    : 3001);
 
 if (!DATA_COOKIE) { console.error('[dashboard] Missing DATA_COOKIE in .env'); process.exit(1); }
 if (!USCM_COOKIE) { console.error('[dashboard] Missing USCM_COOKIE in .env'); process.exit(1); }

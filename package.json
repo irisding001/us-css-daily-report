@@ -1,0 +1,12 @@
+{
+  "name": "us-css-daily-dashboard",
+  "version": "1.0.0",
+  "description": "US CSS Daily Dashboard Server",
+  "main": "dashboard.js",
+  "scripts": {
+    "start": "node dashboard.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
